@@ -16,10 +16,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-25T18:20:35Z",
-            "open_issues": 655,
+            "open_issues": 662,
             "owner": "pydantic",
             "repo": "pydantic",
-            "stars": 29701,
+            "stars": 29726,
             "topics": [
               "hints",
               "json-schema",
@@ -48,8 +48,8 @@
             "id": 14284859,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T15:45:44Z",
-            "open_issues": 164,
+            "last_commit": "2026-11-28T22:48:19Z",
+            "open_issues": 163,
             "owner": "marshmallow-code",
             "repo": "marshmallow",
             "stars": 7242,
@@ -81,7 +81,7 @@
             "open_issues": 178,
             "owner": "python-attrs",
             "repo": "attrs",
-            "stars": 5878,
+            "stars": 5884,
             "topics": [
               "attributes",
               "boilerplate",
@@ -220,8 +220,8 @@
             "id": 17833540,
             "language": "Python",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-26T11:01:12Z",
-            "open_issues": 43,
+            "last_commit": "2026-11-28T18:38:36Z",
+            "open_issues": 44,
             "owner": "beregond",
             "repo": "jsonmodels",
             "stars": 343,
@@ -854,10 +854,10 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-27T10:25:49Z",
-            "open_issues": 525,
+            "open_issues": 531,
             "owner": "django",
             "repo": "django",
-            "stars": 91744,
+            "stars": 91750,
             "topics": [
               "apps",
               "django",
@@ -1353,7 +1353,7 @@
             "open_issues": 61,
             "owner": "python-jsonschema",
             "repo": "jsonschema",
-            "stars": 5002,
+            "stars": 5003,
             "topics": [
               "json",
               "json-schema",
@@ -1380,7 +1380,7 @@
             "open_issues": 32,
             "owner": "pyeve",
             "repo": "cerberus",
-            "stars": 3282,
+            "stars": 3283,
             "topics": [
               "data-validation",
               "python"
@@ -1425,7 +1425,7 @@
             "open_issues": 53,
             "owner": "alecthomas",
             "repo": "voluptuous",
-            "stars": 1851,
+            "stars": 1852,
             "topics": []
           },
           "first_seen": "2026-08-28T06:21:18.629Z"
@@ -1649,7 +1649,7 @@
                 "open_issues": 103,
                 "owner": "sindresorhus",
                 "repo": "awesome",
-                "stars": 544014,
+                "stars": 544495,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1676,7 +1676,7 @@
                 "open_issues": 10,
                 "owner": "jnv",
                 "repo": "lists",
-                "stars": 11683,
+                "stars": 11687,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1706,11 +1706,11 @@
                 "id": 21289110,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T02:09:07Z",
-                "open_issues": 19,
+                "last_commit": "2026-11-28T23:04:26Z",
+                "open_issues": 18,
                 "owner": "vinta",
                 "repo": "awesome-python",
-                "stars": 337596,
+                "stars": 337783,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1853,7 +1853,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:14:53.429Z",
+    "last_updated": "2026-11-29T03:16:58.240Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Python libraries, which implement models, schemas, serializers/deserializers, ODM's/ORM's, Active Records or similar patterns.",
